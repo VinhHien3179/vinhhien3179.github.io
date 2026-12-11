@@ -1,174 +1,45 @@
-<html lang="en">
-
+<!doctype html>
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="description" content="">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <!-- Title -->
-    <title>Vinh Hien - Portfolio </title>
-    <!-- Favicon -->
-    <link rel="icon" href="./img/logo/logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="./css/style.css">
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Xem JSON, XML và giải mã Base64 ngay trên trình duyệt.">
+<title>Devdesk — Developer tools</title>
+<link rel="stylesheet" href="css/tools.css"><script src="js/tools.js" defer></script>
 </head>
-
-<body data-new-gr-c-s-check-loaded="14.1209.0" data-gr-ext-installed="">
-    <!-- Preloader -->
-
-    <!-- /Preloader -->
-
-    <!-- Top Search Form Area -->
-    <div class="top-search-area">
-        <div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered" role="document">
-                <div class="modal-content">
-                    <div class="modal-body">
-                        <!-- Close -->
-                        <button type="button" class="btn close-btn" data-dismiss="modal"><i
-                                class="ti-close"></i></button>
-                        <!-- Form -->
-                        <form action="index.html" method="post">
-                            <input type="search" name="top-search-bar" class="form-control"
-                                placeholder="Search and hit enter...">
-                            <button type="submit">Search</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Header Area Start -->
-    <header class="header-area">
-        <!-- Main Header Start -->
-        <div class="main-header-area">
-            <div class="classy-nav-container breakpoint-off">
-                <div class="container">
-                    <!-- Classy Menu -->
-                    <nav class="classy-navbar justify-content-between" id="alimeNav">
-
-                        <!-- Logo -->
-                        <a class="nav-brand" href="./index.html"><img style="height: 100%;"
-                                src="./img/logo/logo-text.png" alt=""></a>
-
-                        <!-- Navbar Toggler -->
-                        <div class="classy-navbar-toggler">
-                            <span class="navbarToggler"><span></span><span></span><span></span></span>
-                        </div>
-
-                        <!-- Menu -->
-                        <div class="classy-menu">
-                            <!-- Menu Close Button -->
-                            <div class="classycloseIcon">
-                                <div class="cross-wrap"><span class="top"></span><span class="bottom"></span></div>
-                            </div>
-                            <!-- Nav Start -->
-                            <div class="classynav">
-                                <ul id="nav">
-                                    <li data-name="home" class="clssNav active"><div onclick="MainJs.loadPage('home')">Home</div></li>
-                                    <li data-name="about" class="clssNav"><div onclick="MainJs.loadPage('about')">About</div></li>
-                                    <li data-name="contact" class="clssNav"><div onclick="MainJs.loadPage('contact')">Contact</div></li>
-                                </ul>
-
-                                <!-- Search Icon -->
-                                <div class="search-icon" data-toggle="modal" data-target="#searchModal"><i
-                                        class="ti-search"></i></div>
-                            </div>
-                            <!-- Nav End -->
-                        </div>
-                    </nav>
-                </div>
-            </div>
-        </div>
-    </header>
-    <!-- Header Area End -->
-    <div id="container-content" style="width: 100svw;height: max-content;padding-top: 70px;">
-
-    </div>
-   
-
-    <!-- Footer Area Start -->
-    <footer class="footer-area">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="footer-content d-flex align-items-center justify-content-between">
-                        <!-- Copywrite Text -->
-                        <div class="copywrite-text">
-                            <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                                Copyright © 2024
-                                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                            </p>
-                        </div>
-                        <!-- Footer Logo -->
-                        <div class="footer-logo">
-                            <a href="#"><img src="img/logo/logo-fix.png" style="width: 45px;" alt=""></a>
-                        </div>
-                        <!-- Social Info -->
-                        <div class="social-info">
-                            <a href="https://www.facebook.com/vinh.3179/"><i class="ti-facebook" aria-hidden="true"></i></a>
-                            <a href="https://www.linkedin.com/in/%C4%91%E1%BA%B7ng-vinh-hi%E1%BB%83n-534a09150/"><i class="ti-linkedin" aria-hidden="true"></i></a>
-                            <a href="#"><i class="ti-pinterest" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- Footer Area End -->
-
-    <!-- **** All JS Files ***** -->
-    <!-- jQuery 2.2.4 -->
-    <script src="js/jquery.min.js"></script>
-    <!-- Popper -->
-    <script src="js/popper.min.js"></script>
-    <!-- Bootstrap -->
-    <script src="js/bootstrap.min.js"></script>
-    <!-- All Plugins -->
-    <script src="js/alime.bundle.js"></script>
-    <!-- Axios -->
-    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-    <!-- toastify -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
-    <script src="js/libConsole/toastConsole.js"></script>
-    <!-- sweetalert2 -->
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="js/libConsole/axiosConsole.js"></script>
-
-    <script src="js/main.js"></script>
-
-    <a id="scrollUp" href="#top" style="display: none; position: fixed; z-index: 2147483647;">
-        ^
-    </a>
-    <style>
-        /* .single_gallery_item{
-            display: none;
-        } */
-    </style>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <!-- <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-23581568-13"></script> -->
-    <script>
-    (function($) {
-        window.dataLayer = window.dataLayer || [];
-        window.scrollTo({ top: 0 });
-        MainJs.loadPage("home")
-    })(jQuery);
-
-        
-    </script>
-
-    <!-- <script defer=""
-        src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
-        integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
-        data-cf-beacon="{&quot;rayId&quot;:&quot;8ea17e230a9f9ba3&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}},&quot;version&quot;:&quot;2024.10.5&quot;,&quot;token&quot;:&quot;cd0b4b3a733644fc843ef0b185f98241&quot;}"
-        crossorigin="anonymous"></script> -->
-
-
-</body><grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration>
-
+<body>
+<aside class="sidebar">
+<a class="brand" href="#json"><span class="brand-icon">d.</span> devdesk<span class="brand-dot">/</span></a>
+<div class="sidebar-caption">YOUR EVERYDAY TOOLKIT</div>
+<nav aria-label="Công cụ">
+<a href="#json" data-tool="json"><span class="nav-icon">{ }</span><span>JSON to View<small>Khám phá cấu trúc dữ liệu</small></span><span class="nav-arrow">↗</span></a>
+<a href="#xml" data-tool="xml"><span class="nav-icon">&lt;/&gt;</span><span>XML to View<small>Đọc XML dễ dàng hơn</small></span><span class="nav-arrow">↗</span></a>
+<a href="#base64" data-tool="base64"><span class="nav-icon">64</span><span>Decode Base64<small>Văn bản, hình ảnh & PDF</small></span><span class="nav-arrow">↗</span></a>
+</nav>
+<div class="sidebar-bottom"><span class="online-dot"></span> Chỉ chạy trên trình duyệt<p>Dữ liệu của bạn không được gửi<br>lên máy chủ.</p><div class="signature">BUILT FOR THE EVERYDAY WORK.</div></div>
+</aside>
+<main>
+<header class="topbar"><span>Workspace <span class="slash">/</span> <span id="breadcrumb">JSON to View</span></span><span class="local-badge"><span class="online-dot"></span> Local processing</span></header>
+<section class="workspace" aria-labelledby="tool-title">
+<div class="intro"><div><p class="eyebrow">SMALL TOOLS. CLEARER DATA.</p><h1 id="tool-title">JSON to View<span>.</span></h1><p id="tool-description">Từ một đoạn JSON đến cấu trúc rõ ràng. Dán, khám phá và kiểm tra.</p></div><span class="tool-number" aria-hidden="true" id="tool-number">01 / 03</span></div>
+<div class="workbench">
+<section class="panel input-panel" aria-labelledby="input-heading">
+<div class="panel-heading"><h2 id="input-heading"><span class="step">01</span> Dữ liệu đầu vào</h2><button id="sample" class="text-button">Dùng mẫu ↗</button></div>
+<div class="editor-meta"><label for="source" id="source-label">JSON</label><span>UTF-8</span></div>
+<textarea id="source" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="input-help" placeholder="Dán JSON tại đây…"></textarea>
+<div class="input-bottom"><span id="char-count">0 ký tự</span><button id="clear" class="text-button">Xóa nội dung</button></div>
+<div class="input-actions"><div id="decode-options" hidden><label for="decode-type">Định dạng kết quả</label><select id="decode-type"><option value="auto">Tự nhận diện</option><option value="text">Văn bản (UTF-8)</option><option value="image">Hình ảnh</option><option value="pdf">PDF</option></select></div><button id="run" class="primary-button">Xem JSON <span>→</span></button><p id="input-help">Ctrl / ⌘ + Enter để xử lý</p></div>
+</section>
+<section class="panel output-panel" aria-labelledby="output-heading">
+<div class="panel-heading"><h2 id="output-heading"><span class="step">02</span> Kết quả</h2><span class="status" id="status">Sẵn sàng</span></div>
+<div class="output-toolbar"><div id="tree-actions"><button id="expand" title="Mở toàn bộ nhánh" disabled>Mở tất cả</button><button id="collapse" title="Thu gọn toàn bộ nhánh" disabled>Thu gọn</button></div><div class="export-actions"><button id="copy" disabled>Sao chép</button><a id="download" hidden>Tải xuống ↓</a></div></div>
+<div id="path" class="path">Kết quả sẽ xuất hiện tại đây</div>
+<div id="result" tabindex="0"></div>
+<div class="result-footer"><span id="result-info">Chưa có dữ liệu</span><span id="view-label">TREE VIEW</span></div>
+</section>
+</div>
+<div id="message" role="status" aria-live="polite"></div>
+<footer class="workspace-footer"><span><span class="shield">◇</span> Riêng tư từ đầu vào đến kết quả.</span><span>Không cài đặt. Không đăng nhập.</span></footer>
+</section>
+</main>
+</body>
 </html>
